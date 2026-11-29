@@ -162,9 +162,6 @@
         <mxCell id="1fa4zcwSPJpmXj3G54sw-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="Analog Circuit + ADC&lt;div&gt;模拟电信号 -&amp;gt; 数字信号&lt;/div&gt;" vertex="1">
           <mxGeometry height="155" width="130" x="530" y="242.5" as="geometry" />
         </mxCell>
-        <mxCell id="1fa4zcwSPJpmXj3G54sw-22" parent="1" style="shape=wedgeCallout;whiteSpace=wrap;html=1;" value="环境中的光线" vertex="1">
-          <mxGeometry height="80" width="120" x="70" y="80" as="geometry" />
-        </mxCell>
         <mxCell id="1fa4zcwSPJpmXj3G54sw-27" edge="1" parent="1" source="1fa4zcwSPJpmXj3G54sw-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="1fa4zcwSPJpmXj3G54sw-26" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -185,6 +182,9 @@
         </mxCell>
         <mxCell id="1fa4zcwSPJpmXj3G54sw-31" parent="1" style="shape=wedgeCallout;whiteSpace=wrap;html=1;align=center;" value="图像处理" vertex="1">
           <mxGeometry height="80" width="130" x="920" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="1fa4zcwSPJpmXj3G54sw-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="环境中的光线" vertex="1">
+          <mxGeometry height="30" width="140" x="40" y="230" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
