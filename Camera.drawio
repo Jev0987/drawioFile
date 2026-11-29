@@ -1,110 +1,6 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" pages="2">
-  <diagram name="第 1 页" id="ULTU1I77-TE1EYv6J3k7">
-    <mxGraphModel dx="1130" dy="619" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="GyntzlskG0UPcChYsorm-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-1" target="GyntzlskG0UPcChYsorm-2">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-1" target="GyntzlskG0UPcChYsorm-10">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-1" value="dataHandle" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="440" y="360" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-2" target="GyntzlskG0UPcChYsorm-8">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-2" value="onFrame" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="640" y="490" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-5" target="GyntzlskG0UPcChYsorm-1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-5" value="start" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="425" y="210" width="150" height="80" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-8" target="GyntzlskG0UPcChYsorm-30">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-8" value="onFrameWithInfo" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="640" y="630" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-10" target="GyntzlskG0UPcChYsorm-14">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-10" value="controlOriginalData" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="240" y="490" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-12" value="回传数据帧共享内存信息" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="717" y="430" width="160" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-13" value="回传原始数据帧数据" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="310" y="440" width="130" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-14" target="GyntzlskG0UPcChYsorm-16">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-14" value="orig_thread_(postOrigTask)" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="190" y="630" width="220" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-16" target="GyntzlskG0UPcChYsorm-19">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-16" value="packageOrigFrame" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="240" y="770" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-18" value="创建读数据线程" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="150" y="570" width="110" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-19" target="GyntzlskG0UPcChYsorm-23">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-19" value="onOrigFrame" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="240" y="910" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-21" value="拷贝数据流信息到共享内存" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="80" y="710" width="170" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-22" value="传递原始数据帧数据地址，大小和时间戳" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="20" y="858" width="240" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-23" target="GyntzlskG0UPcChYsorm-26">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-23" value="env-&amp;gt;GetMethodID(clazz_, &quot;onORigFrame&quot;, &quot;(IIJ)V&quot;)" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="125" y="1050" width="350" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-25" value="回传到KT层 Native的函数" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="80" y="990" width="160" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-26" value="cameraOrigDataCallBack" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="210" y="1190" width="180" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-29" value="KT 层 CameraDataCallBack 对象调用回调" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="10" y="1139" width="250" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-30" target="GyntzlskG0UPcChYsorm-33">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-30" value="env-&amp;gt;GetMethodID(clazz_, &quot;onFrameWithInfo&quot;, &quot;(IIJ)V&quot;)" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="525" y="760" width="350" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-32" value="回传到KT层 Native的函数" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="740" y="710" width="160" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-33" value="cameraRgbDataCallBack" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="610" y="888" width="180" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="GyntzlskG0UPcChYsorm-35" value="KT 层 CameraDataCallBack 对象调用回调" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="740" y="840" width="250" height="30" as="geometry" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-  <diagram id="GNoKQCCxLiop28ahJ4_S" name="第 2 页">
-    <mxGraphModel dx="2315" dy="854" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" pages="3">
+  <diagram id="GNoKQCCxLiop28ahJ4_S" name="camera 完整链路">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -188,6 +84,145 @@
         </mxCell>
         <mxCell id="1fa4zcwSPJpmXj3G54sw-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="聚焦后的光线" vertex="1">
           <mxGeometry height="30" width="110" x="220" y="230" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ELXTprPwaGu0Vs-_30GP" name="光线转换成数字完整链路">
+    <mxGraphModel dx="1488" dy="854" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="W5PWLJyeT-fKDquN1syL-3" edge="1" parent="1" source="W5PWLJyeT-fKDquN1syL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="W5PWLJyeT-fKDquN1syL-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="W5PWLJyeT-fKDquN1syL-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Reset" vertex="1">
+          <mxGeometry height="60" width="190" x="170" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="W5PWLJyeT-fKDquN1syL-5" edge="1" parent="1" source="W5PWLJyeT-fKDquN1syL-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="W5PWLJyeT-fKDquN1syL-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="W5PWLJyeT-fKDquN1syL-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Intergration/Exposure" vertex="1">
+          <mxGeometry height="60" width="190" x="170" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="W5PWLJyeT-fKDquN1syL-7" edge="1" parent="1" source="W5PWLJyeT-fKDquN1syL-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="W5PWLJyeT-fKDquN1syL-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="W5PWLJyeT-fKDquN1syL-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Charge Transfer" vertex="1">
+          <mxGeometry height="60" width="190" x="170" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="W5PWLJyeT-fKDquN1syL-9" edge="1" parent="1" source="W5PWLJyeT-fKDquN1syL-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="W5PWLJyeT-fKDquN1syL-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="W5PWLJyeT-fKDquN1syL-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Readout" vertex="1">
+          <mxGeometry height="60" width="190" x="170" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="W5PWLJyeT-fKDquN1syL-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Analog Gain + ADC" vertex="1">
+          <mxGeometry height="60" width="190" x="170" y="700" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="第 1 页" id="ULTU1I77-TE1EYv6J3k7">
+    <mxGraphModel dx="1884" dy="1081" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GyntzlskG0UPcChYsorm-7" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="GyntzlskG0UPcChYsorm-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-11" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GyntzlskG0UPcChYsorm-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="dataHandle" vertex="1">
+          <mxGeometry height="60" width="120" x="440" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-9" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GyntzlskG0UPcChYsorm-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-2" parent="1" style="whiteSpace=wrap;html=1;" value="onFrame" vertex="1">
+          <mxGeometry height="60" width="120" x="640" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-6" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GyntzlskG0UPcChYsorm-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-5" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="start" vertex="1">
+          <mxGeometry height="80" width="150" x="425" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-31" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GyntzlskG0UPcChYsorm-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-8" parent="1" style="whiteSpace=wrap;html=1;" value="onFrameWithInfo" vertex="1">
+          <mxGeometry height="60" width="120" x="640" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-15" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GyntzlskG0UPcChYsorm-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-10" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="controlOriginalData" vertex="1">
+          <mxGeometry height="60" width="120" x="240" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-12" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="回传数据帧共享内存信息" vertex="1">
+          <mxGeometry height="30" width="160" x="717" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-13" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="回传原始数据帧数据" vertex="1">
+          <mxGeometry height="30" width="130" x="310" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-17" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GyntzlskG0UPcChYsorm-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-14" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="orig_thread_(postOrigTask)" vertex="1">
+          <mxGeometry height="60" width="220" x="190" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-20" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GyntzlskG0UPcChYsorm-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-16" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="packageOrigFrame" vertex="1">
+          <mxGeometry height="60" width="120" x="240" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-18" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="创建读数据线程" vertex="1">
+          <mxGeometry height="30" width="110" x="150" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-24" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GyntzlskG0UPcChYsorm-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-19" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="onOrigFrame" vertex="1">
+          <mxGeometry height="60" width="120" x="240" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-21" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="拷贝数据流信息到共享内存" vertex="1">
+          <mxGeometry height="30" width="170" x="80" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-22" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="传递原始数据帧数据地址，大小和时间戳" vertex="1">
+          <mxGeometry height="30" width="240" x="20" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-27" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GyntzlskG0UPcChYsorm-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-23" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="env-&amp;gt;GetMethodID(clazz_, &quot;onORigFrame&quot;, &quot;(IIJ)V&quot;)" vertex="1">
+          <mxGeometry height="60" width="350" x="125" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-25" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="回传到KT层 Native的函数" vertex="1">
+          <mxGeometry height="30" width="160" x="80" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-26" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="cameraOrigDataCallBack" vertex="1">
+          <mxGeometry height="60" width="180" x="210" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-29" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="KT 层 CameraDataCallBack 对象调用回调" vertex="1">
+          <mxGeometry height="30" width="250" x="10" y="1139" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-34" edge="1" parent="1" source="GyntzlskG0UPcChYsorm-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GyntzlskG0UPcChYsorm-33" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-30" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="env-&amp;gt;GetMethodID(clazz_, &quot;onFrameWithInfo&quot;, &quot;(IIJ)V&quot;)" vertex="1">
+          <mxGeometry height="60" width="350" x="525" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-32" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="回传到KT层 Native的函数" vertex="1">
+          <mxGeometry height="30" width="160" x="740" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-33" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="cameraRgbDataCallBack" vertex="1">
+          <mxGeometry height="60" width="180" x="610" y="888" as="geometry" />
+        </mxCell>
+        <mxCell id="GyntzlskG0UPcChYsorm-35" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="KT 层 CameraDataCallBack 对象调用回调" vertex="1">
+          <mxGeometry height="30" width="250" x="740" y="840" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
