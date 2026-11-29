@@ -165,16 +165,16 @@
         <mxCell id="1fa4zcwSPJpmXj3G54sw-27" edge="1" parent="1" source="1fa4zcwSPJpmXj3G54sw-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="1fa4zcwSPJpmXj3G54sw-26" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="1fa4zcwSPJpmXj3G54sw-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="RAW Bayer Data&lt;div&gt;RAW10 / RAW12&lt;/div&gt;" vertex="1">
+        <mxCell id="1fa4zcwSPJpmXj3G54sw-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="RAW Bayer Data&lt;div&gt;RAW10 / RAW12&lt;/div&gt;" vertex="1">
           <mxGeometry height="155" width="130" x="730" y="242.5" as="geometry" />
         </mxCell>
         <mxCell id="1fa4zcwSPJpmXj3G54sw-29" edge="1" parent="1" source="1fa4zcwSPJpmXj3G54sw-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="1fa4zcwSPJpmXj3G54sw-28" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="1fa4zcwSPJpmXj3G54sw-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ISP&lt;div&gt;去马赛克&lt;/div&gt;&lt;div&gt;降噪&lt;/div&gt;&lt;div&gt;颜色处理&lt;/div&gt;" vertex="1">
+        <mxCell id="1fa4zcwSPJpmXj3G54sw-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="ISP&lt;div&gt;去马赛克&lt;/div&gt;&lt;div&gt;降噪&lt;/div&gt;&lt;div&gt;颜色处理&lt;/div&gt;" vertex="1">
           <mxGeometry height="155" width="90" x="910" y="242.5" as="geometry" />
         </mxCell>
-        <mxCell id="1fa4zcwSPJpmXj3G54sw-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Digital Image&lt;div&gt;RGB / YUV / NV12&lt;/div&gt;" vertex="1">
+        <mxCell id="1fa4zcwSPJpmXj3G54sw-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="Digital Image&lt;div&gt;RGB / YUV / NV12&lt;/div&gt;" vertex="1">
           <mxGeometry height="155" width="110" x="1060" y="242.5" as="geometry" />
         </mxCell>
         <mxCell id="1fa4zcwSPJpmXj3G54sw-30" parent="1" style="shape=wedgeCallout;whiteSpace=wrap;html=1;align=right;" value="数字化&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;" vertex="1">
@@ -185,6 +185,9 @@
         </mxCell>
         <mxCell id="1fa4zcwSPJpmXj3G54sw-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="环境中的光线" vertex="1">
           <mxGeometry height="30" width="140" x="40" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="1fa4zcwSPJpmXj3G54sw-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="聚焦后的光线" vertex="1">
+          <mxGeometry height="30" width="110" x="220" y="230" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
