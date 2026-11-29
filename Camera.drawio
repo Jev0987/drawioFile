@@ -96,34 +96,34 @@
         <mxCell id="W5PWLJyeT-fKDquN1syL-3" edge="1" parent="1" source="W5PWLJyeT-fKDquN1syL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="W5PWLJyeT-fKDquN1syL-2" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="W5PWLJyeT-fKDquN1syL-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Reset" vertex="1">
+        <mxCell id="W5PWLJyeT-fKDquN1syL-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Reset&lt;div&gt;复位像素，建立初始姿态&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="190" x="170" y="140" as="geometry" />
         </mxCell>
         <mxCell id="W5PWLJyeT-fKDquN1syL-5" edge="1" parent="1" source="W5PWLJyeT-fKDquN1syL-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="W5PWLJyeT-fKDquN1syL-4" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="W5PWLJyeT-fKDquN1syL-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Intergration/Exposure" vertex="1">
+        <mxCell id="W5PWLJyeT-fKDquN1syL-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Intergration/Exposure&lt;div&gt;曝光期间，光子产生光电子&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="190" x="170" y="280" as="geometry" />
         </mxCell>
         <mxCell id="W5PWLJyeT-fKDquN1syL-7" edge="1" parent="1" source="W5PWLJyeT-fKDquN1syL-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="W5PWLJyeT-fKDquN1syL-6" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="W5PWLJyeT-fKDquN1syL-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Charge Transfer" vertex="1">
+        <mxCell id="W5PWLJyeT-fKDquN1syL-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Charge Transfer&lt;div&gt;转移积累的电荷&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="190" x="170" y="420" as="geometry" />
         </mxCell>
         <mxCell id="W5PWLJyeT-fKDquN1syL-9" edge="1" parent="1" source="W5PWLJyeT-fKDquN1syL-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="W5PWLJyeT-fKDquN1syL-8" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="W5PWLJyeT-fKDquN1syL-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Readout" vertex="1">
+        <mxCell id="W5PWLJyeT-fKDquN1syL-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Readout&lt;div&gt;将电荷转换为模拟电压并读出&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="190" x="170" y="560" as="geometry" />
         </mxCell>
         <mxCell id="W5PWLJyeT-fKDquN1syL-13" edge="1" parent="1" source="W5PWLJyeT-fKDquN1syL-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="W5PWLJyeT-fKDquN1syL-12" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="W5PWLJyeT-fKDquN1syL-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Analog Gain + ADC" vertex="1">
+        <mxCell id="W5PWLJyeT-fKDquN1syL-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Analog Gain + ADC&lt;div&gt;模拟信号放大，数字量化&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="190" x="170" y="700" as="geometry" />
         </mxCell>
-        <mxCell id="W5PWLJyeT-fKDquN1syL-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Digital Pixel Value" vertex="1">
+        <mxCell id="W5PWLJyeT-fKDquN1syL-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Digital Pixel Value&lt;div&gt;得到对应的 RAW 数值&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="190" x="170" y="840" as="geometry" />
         </mxCell>
       </root>
