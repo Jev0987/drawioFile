@@ -5,7 +5,10 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="PVZzYTq9hI4nlc2fFkCq-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="物理&lt;div&gt;E-STOP&lt;/div&gt;" vertex="1">
-          <mxGeometry height="90" width="110" x="50" y="330" as="geometry" />
+          <mxGeometry height="90" width="110" x="60" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="R8so1Cex9yDYngyCFeQa-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="遥控&lt;div&gt;E-STOP&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="110" x="60" y="380" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
