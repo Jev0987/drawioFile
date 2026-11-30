@@ -22,16 +22,16 @@
           <mxGeometry height="30" width="60" x="270" y="270" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-10" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="320" width="20" x="30" y="230" as="geometry" />
+          <mxGeometry height="320" width="20" x="30" y="240" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="ORIN" vertex="1">
-          <mxGeometry height="30" width="60" x="-80" y="375" as="geometry" />
+          <mxGeometry height="30" width="60" x="-80" y="385" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-12" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="110" width="20" x="30" y="110" as="geometry" />
+          <mxGeometry height="110" width="20" x="30" y="120" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="MCU" vertex="1">
-          <mxGeometry height="30" width="60" x="-80" y="150" as="geometry" />
+          <mxGeometry height="30" width="60" x="-80" y="160" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-15" edge="1" parent="1" source="R8so1Cex9yDYngyCFeQa-14" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="R8so1Cex9yDYngyCFeQa-7" value="">
           <mxGeometry relative="1" as="geometry" />
