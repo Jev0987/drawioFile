@@ -4,11 +4,11 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="PVZzYTq9hI4nlc2fFkCq-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="物理&lt;div&gt;E-STOP&lt;/div&gt;" vertex="1">
-          <mxGeometry height="90" width="110" x="60" y="180" as="geometry" />
+        <mxCell id="PVZzYTq9hI4nlc2fFkCq-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="物理&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;E-STOP (拍急停按钮)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="350" x="80" y="110" as="geometry" />
         </mxCell>
-        <mxCell id="R8so1Cex9yDYngyCFeQa-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="遥控&lt;div&gt;E-STOP&lt;/div&gt;" vertex="1">
-          <mxGeometry height="90" width="110" x="60" y="450" as="geometry" />
+        <mxCell id="R8so1Cex9yDYngyCFeQa-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="遥控&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;E-STOP&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="330" x="600" y="110" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
