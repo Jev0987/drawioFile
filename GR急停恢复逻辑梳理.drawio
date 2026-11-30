@@ -4,20 +4,16 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="R8so1Cex9yDYngyCFeQa-6" edge="1" parent="1" source="PVZzYTq9hI4nlc2fFkCq-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="R8so1Cex9yDYngyCFeQa-4" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="R8so1Cex9yDYngyCFeQa-6" edge="1" parent="1" source="PVZzYTq9hI4nlc2fFkCq-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="R8so1Cex9yDYngyCFeQa-14" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="255" y="200" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="PVZzYTq9hI4nlc2fFkCq-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="物理&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;E-STOP (拍急停按钮)&lt;/span&gt;" vertex="1">
           <mxGeometry height="40" width="350" x="80" y="110" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="遥控&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;E-STOP (遥控器按 L2 + R2)&lt;/span&gt;" vertex="1">
           <mxGeometry height="40" width="330" x="600" y="110" as="geometry" />
-        </mxCell>
-        <mxCell id="R8so1Cex9yDYngyCFeQa-8" edge="1" parent="1" source="R8so1Cex9yDYngyCFeQa-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="R8so1Cex9yDYngyCFeQa-7" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="R8so1Cex9yDYngyCFeQa-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="PMU" vertex="1">
-          <mxGeometry height="60" width="280" x="115" y="200" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="pmu_agent_node" vertex="1">
           <mxGeometry height="60" width="280" x="115" y="310" as="geometry" />
@@ -36,6 +32,12 @@
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="MCU" vertex="1">
           <mxGeometry height="30" width="60" x="-80" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="R8so1Cex9yDYngyCFeQa-15" edge="1" parent="1" source="R8so1Cex9yDYngyCFeQa-14" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="R8so1Cex9yDYngyCFeQa-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R8so1Cex9yDYngyCFeQa-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PMU" vertex="1">
+          <mxGeometry height="60" width="120" x="195" y="200" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
