@@ -238,8 +238,8 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="vx1g9RwtMCCvOMUfFS4l-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="CMOS Image Sensor" vertex="1">
-          <mxGeometry height="60" width="150" x="40" y="350" as="geometry" />
+        <mxCell id="vx1g9RwtMCCvOMUfFS4l-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="CMOS Image Sensor&lt;div&gt;光电转换，ADC&lt;/div&gt;&lt;div&gt;RAW Bayer&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="180" x="10" y="340" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
