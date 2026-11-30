@@ -25,7 +25,7 @@
           <mxGeometry height="30" width="60" x="270" y="270" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-10" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="230" width="20" x="30" y="240" as="geometry" />
+          <mxGeometry height="210" width="20" x="30" y="240" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="ORIN" vertex="1">
           <mxGeometry height="30" width="60" x="-80" y="385" as="geometry" />
@@ -46,10 +46,10 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="battery_info_os" vertex="1">
-          <mxGeometry height="60" width="280" x="115" y="450" as="geometry" />
+          <mxGeometry height="60" width="280" x="115" y="430" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;ros2 topic&lt;/b&gt;&lt;div&gt;/pmu_can_agent_node/emergency_state&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="260" x="260" y="395" as="geometry" />
+          <mxGeometry height="30" width="260" x="260" y="390" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="battery_info_os" vertex="1">
           <mxGeometry height="60" width="280" x="115" y="590" as="geometry" />
