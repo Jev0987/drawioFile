@@ -13,7 +13,7 @@
           <mxGeometry height="40" width="350" x="80" y="110" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="遥控&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;E-STOP (遥控器按 L2 + R2)&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="330" x="600" y="110" as="geometry" />
+          <mxGeometry height="40" width="330" x="1890" y="120" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-17" edge="1" parent="1" source="R8so1Cex9yDYngyCFeQa-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="R8so1Cex9yDYngyCFeQa-16" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -52,7 +52,7 @@
           <mxGeometry height="30" width="260" x="260" y="390" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="battery_info_os" vertex="1">
-          <mxGeometry height="60" width="280" x="115" y="590" as="geometry" />
+          <mxGeometry height="60" width="280" x="115" y="555" as="geometry" />
         </mxCell>
         <mxCell id="R8so1Cex9yDYngyCFeQa-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;IO&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="60" x="260" y="165" as="geometry" />
