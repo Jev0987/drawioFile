@@ -62,8 +62,11 @@
         <mxCell id="KxYHKCQGt7uISxC4XTGY-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ETH" vertex="1">
           <mxGeometry height="30" width="60" x="130" y="320" as="geometry" />
         </mxCell>
-        <mxCell id="KxYHKCQGt7uISxC4XTGY-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="GMSL" vertex="1">
+        <mxCell id="KxYHKCQGt7uISxC4XTGY-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="GMSL/MIPI" vertex="1">
           <mxGeometry height="30" width="60" x="130" y="436" as="geometry" />
+        </mxCell>
+        <mxCell id="KxYHKCQGt7uISxC4XTGY-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="122" width="180" x="1390" y="310" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
