@@ -45,7 +45,7 @@
           <mxGeometry height="122" width="180" x="860" y="286" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontSize=15;" value="Canbus" vertex="1">
-          <mxGeometry height="30" width="60" x="780" y="340" as="geometry" />
+          <mxGeometry height="30" width="60" x="735" y="310" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontSize=15;" value="Canbus / UART" vertex="1">
           <mxGeometry height="30" width="60" x="960" y="452" as="geometry" />
