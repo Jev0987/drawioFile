@@ -38,7 +38,7 @@
           <mxGeometry height="170" width="120" x="400" y="290" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Security MCU" vertex="1">
-          <mxGeometry height="122" width="130" x="630" y="508" as="geometry" />
+          <mxGeometry height="122" width="130" x="630" y="539" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-15" edge="1" parent="1" source="KxYHKCQGt7uISxC4XTGY-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;" target="KxYHKCQGt7uISxC4XTGY-11" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -50,7 +50,7 @@
           <mxGeometry height="30" width="60" x="545" y="340" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Canbus / UART" vertex="1">
-          <mxGeometry height="30" width="60" x="700" y="455" as="geometry" />
+          <mxGeometry height="30" width="60" x="700" y="480" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
