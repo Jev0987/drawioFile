@@ -30,7 +30,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;OS&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;ORIN&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="249" width="420" x="340" y="250.5" as="geometry" />
+          <mxGeometry height="249" width="420" x="240" y="250.5" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Security MCU" vertex="1">
           <mxGeometry height="122" width="180" x="860" y="539" as="geometry" />
@@ -52,6 +52,12 @@
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=15;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;Watchdog&lt;/span&gt;" vertex="1">
           <mxGeometry height="50" width="180" x="860" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="KxYHKCQGt7uISxC4XTGY-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="USB" vertex="1">
+          <mxGeometry height="30" width="60" x="120" y="299" as="geometry" />
+        </mxCell>
+        <mxCell id="KxYHKCQGt7uISxC4XTGY-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ETH" vertex="1">
+          <mxGeometry height="30" width="60" x="120" y="406" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
