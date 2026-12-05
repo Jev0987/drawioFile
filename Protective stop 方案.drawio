@@ -33,19 +33,25 @@
           <mxGeometry height="249" width="420" x="340" y="250.5" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Security MCU" vertex="1">
-          <mxGeometry height="122" width="130" x="860" y="539" as="geometry" />
+          <mxGeometry height="122" width="180" x="860" y="539" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-15" edge="1" parent="1" source="KxYHKCQGt7uISxC4XTGY-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;strokeWidth=2;fontSize=15;" target="KxYHKCQGt7uISxC4XTGY-11" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=15;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;PMU&lt;/span&gt;" vertex="1">
-          <mxGeometry height="122" width="130" x="860" y="314" as="geometry" />
+          <mxGeometry height="122" width="180" x="860" y="314" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontSize=15;" value="Canbus" vertex="1">
           <mxGeometry height="30" width="60" x="780" y="340" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontSize=15;" value="Canbus / UART" vertex="1">
-          <mxGeometry height="30" width="60" x="930" y="480" as="geometry" />
+          <mxGeometry height="30" width="60" x="960" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="KxYHKCQGt7uISxC4XTGY-19" edge="1" parent="1" source="KxYHKCQGt7uISxC4XTGY-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="KxYHKCQGt7uISxC4XTGY-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KxYHKCQGt7uISxC4XTGY-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=15;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;Watchdog&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="180" x="860" y="210" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
