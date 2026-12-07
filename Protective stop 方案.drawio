@@ -136,7 +136,7 @@
           <mxGeometry height="100" width="200" x="1080" y="380" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Canbus" vertex="1">
-          <mxGeometry height="30" width="60" x="890" y="310" as="geometry" />
+          <mxGeometry height="30" width="60" x="890" y="290" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=17;" value="&lt;b&gt;ORIN&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="60" x="605" y="240" as="geometry" />
