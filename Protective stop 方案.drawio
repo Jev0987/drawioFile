@@ -99,8 +99,8 @@
         <mxCell id="UYckWLdVtRh5kDDpAo3n-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Head and Torso Motors" vertex="1">
           <mxGeometry height="122" width="180" x="1330" y="346" as="geometry" />
         </mxCell>
-        <mxCell id="UYckWLdVtRh5kDDpAo3n-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="IPC" vertex="1">
-          <mxGeometry height="30" width="60" x="760" y="190" as="geometry" />
+        <mxCell id="UYckWLdVtRh5kDDpAo3n-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;IPC&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="420" y="290" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
