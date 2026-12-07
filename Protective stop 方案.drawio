@@ -76,7 +76,7 @@
           <mxGeometry height="50" width="180" x="1180" y="1254" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;" value="" vertex="1">
-          <mxGeometry height="370" width="710" x="250" y="210" as="geometry" />
+          <mxGeometry height="370" width="520" x="250" y="210" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Arm Motors" vertex="1">
           <mxGeometry height="122" width="180" x="1160" y="190" as="geometry" />
@@ -85,13 +85,13 @@
           <mxGeometry height="122" width="180" x="1160" y="524" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=16;" value="ORIN" vertex="1">
-          <mxGeometry height="30" width="80" x="570" y="210" as="geometry" />
+          <mxGeometry height="30" width="80" x="460" y="210" as="geometry" />
         </mxCell>
-        <mxCell id="UYckWLdVtRh5kDDpAo3n-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=14;strokeWidth=2;" value="nvq_hardware" vertex="1">
+        <mxCell id="UYckWLdVtRh5kDDpAo3n-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=14;strokeWidth=2;" value="hardware&lt;div&gt;module&lt;/div&gt;" vertex="1">
           <mxGeometry height="286" width="120" x="280" y="252" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=14;strokeWidth=2;" value="nvq_hardware" vertex="1">
-          <mxGeometry height="108" width="230" x="480" y="254" as="geometry" />
+          <mxGeometry height="108" width="230" x="495" y="252" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Head and Torso Motors" vertex="1">
           <mxGeometry height="122" width="180" x="1160" y="356" as="geometry" />
