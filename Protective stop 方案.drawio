@@ -126,7 +126,7 @@
         <mxCell id="Ou64tn7M2icpnfrlgVQc-16" edge="1" parent="1" source="Ou64tn7M2icpnfrlgVQc-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;" target="Ou64tn7M2icpnfrlgVQc-15">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Ou64tn7M2icpnfrlgVQc-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Protective Stop Module&lt;/font&gt;" vertex="1">
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;" value="" vertex="1">
           <mxGeometry height="145" width="200" x="630" y="332.5" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;" value="Frame rate fault (IPC)" vertex="1">
@@ -181,7 +181,10 @@
           <mxGeometry height="40" width="110" x="1064" y="110" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Stop all CAN transmissions&lt;/font&gt;" vertex="1">
-          <mxGeometry height="100" width="250" x="1000" y="575" as="geometry" />
+          <mxGeometry height="50" width="180" x="640" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;Protective Stop Module&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="160" x="650" y="340" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
