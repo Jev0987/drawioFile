@@ -46,7 +46,7 @@
         <mxCell id="UYckWLdVtRh5kDDpAo3n-18" edge="1" parent="1" source="UYckWLdVtRh5kDDpAo3n-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;" target="UYckWLdVtRh5kDDpAo3n-17" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UYckWLdVtRh5kDDpAo3n-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;ORIN&lt;/font&gt;" vertex="1">
+        <mxCell id="UYckWLdVtRh5kDDpAo3n-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;ORIN&lt;/font&gt;" vertex="1">
           <mxGeometry height="286" width="260" x="250" y="252" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Arm Motors" vertex="1">
