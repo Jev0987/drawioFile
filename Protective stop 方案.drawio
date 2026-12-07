@@ -150,8 +150,14 @@
         <mxCell id="Ou64tn7M2icpnfrlgVQc-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;EStop module&lt;/span&gt;" vertex="1">
           <mxGeometry height="110" width="140" x="414" y="430" as="geometry" />
         </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-31" edge="1" parent="1" source="Ou64tn7M2icpnfrlgVQc-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Ou64tn7M2icpnfrlgVQc-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;Security MCU&lt;/span&gt;" vertex="1">
-          <mxGeometry height="50" width="270" x="420" y="600" as="geometry" />
+          <mxGeometry height="50" width="200" x="384" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;FET Driver&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="140" x="665" y="600" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
