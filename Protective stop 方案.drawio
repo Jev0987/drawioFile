@@ -144,8 +144,14 @@
         <mxCell id="Ou64tn7M2icpnfrlgVQc-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Canbus" vertex="1">
           <mxGeometry height="30" width="60" x="890" y="430" as="geometry" />
         </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-29" edge="1" parent="1" source="Ou64tn7M2icpnfrlgVQc-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;" target="Ou64tn7M2icpnfrlgVQc-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;EStop module&lt;/span&gt;" vertex="1">
           <mxGeometry height="110" width="140" x="414" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;Security MCU&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="270" x="420" y="600" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
