@@ -184,7 +184,7 @@
           <mxGeometry height="50" width="180" x="640" y="410" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;Protective Stop Module&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="160" x="650" y="340" as="geometry" />
+          <mxGeometry height="30" width="160" x="650" y="355" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
