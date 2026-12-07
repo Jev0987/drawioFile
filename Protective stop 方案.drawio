@@ -67,7 +67,7 @@
           <mxGeometry height="30" width="60" x="130" y="478" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=15;" value="" vertex="1">
-          <mxGeometry height="122" width="180" x="1390" y="310" as="geometry" />
+          <mxGeometry height="122" width="180" x="1730" y="329" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-31" edge="1" parent="1" source="KxYHKCQGt7uISxC4XTGY-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="KxYHKCQGt7uISxC4XTGY-11" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -78,17 +78,23 @@
         <mxCell id="UYckWLdVtRh5kDDpAo3n-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;" value="" vertex="1">
           <mxGeometry height="370" width="710" x="250" y="210" as="geometry" />
         </mxCell>
-        <mxCell id="UYckWLdVtRh5kDDpAo3n-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Arm Motor" vertex="1">
-          <mxGeometry height="122" width="180" x="1151" y="140" as="geometry" />
+        <mxCell id="UYckWLdVtRh5kDDpAo3n-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Arm Motors" vertex="1">
+          <mxGeometry height="122" width="180" x="1160" y="190" as="geometry" />
         </mxCell>
-        <mxCell id="UYckWLdVtRh5kDDpAo3n-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Arm Motor" vertex="1">
-          <mxGeometry height="122" width="180" x="1151" y="360" as="geometry" />
+        <mxCell id="UYckWLdVtRh5kDDpAo3n-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Chassis&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;Motors&lt;/span&gt;" vertex="1">
+          <mxGeometry height="122" width="180" x="1160" y="524" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=16;" value="ORIN" vertex="1">
           <mxGeometry height="30" width="80" x="570" y="210" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=14;strokeWidth=2;" value="nvq_hardware" vertex="1">
           <mxGeometry height="286" width="120" x="280" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="UYckWLdVtRh5kDDpAo3n-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=14;strokeWidth=2;" value="nvq_hardware" vertex="1">
+          <mxGeometry height="108" width="230" x="480" y="254" as="geometry" />
+        </mxCell>
+        <mxCell id="UYckWLdVtRh5kDDpAo3n-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Head and Torso Motors" vertex="1">
+          <mxGeometry height="122" width="180" x="1160" y="356" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
