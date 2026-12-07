@@ -79,22 +79,25 @@
           <mxGeometry height="370" width="520" x="250" y="210" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Arm Motors" vertex="1">
-          <mxGeometry height="122" width="180" x="1160" y="190" as="geometry" />
+          <mxGeometry height="122" width="180" x="1330" y="180" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Chassis&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;Motors&lt;/span&gt;" vertex="1">
-          <mxGeometry height="122" width="180" x="1160" y="524" as="geometry" />
+          <mxGeometry height="122" width="180" x="1330" y="514" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=16;" value="ORIN" vertex="1">
           <mxGeometry height="30" width="80" x="460" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="UYckWLdVtRh5kDDpAo3n-12" edge="1" parent="1" source="UYckWLdVtRh5kDDpAo3n-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UYckWLdVtRh5kDDpAo3n-9">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=14;strokeWidth=2;" value="hardware&lt;div&gt;module&lt;/div&gt;" vertex="1">
           <mxGeometry height="286" width="120" x="280" y="252" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=14;strokeWidth=2;" value="protective stop module" vertex="1">
-          <mxGeometry height="108" width="230" x="495" y="252" as="geometry" />
+          <mxGeometry height="108" width="230" x="500" y="270" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Head and Torso Motors" vertex="1">
-          <mxGeometry height="122" width="180" x="1160" y="356" as="geometry" />
+          <mxGeometry height="122" width="180" x="1330" y="346" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
