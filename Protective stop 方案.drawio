@@ -41,7 +41,7 @@
           <mxGeometry height="30" width="60" x="130" y="478" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=16;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;FET Driver&lt;/span&gt;" vertex="1">
-          <mxGeometry height="82" width="190" x="570" y="600" as="geometry" />
+          <mxGeometry height="82" width="190" x="580" y="600" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-18" edge="1" parent="1" source="UYckWLdVtRh5kDDpAo3n-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;" target="UYckWLdVtRh5kDDpAo3n-17" value="">
           <mxGeometry relative="1" as="geometry" />
