@@ -186,6 +186,9 @@
         <mxCell id="Ou64tn7M2icpnfrlgVQc-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;Protective Stop Module&lt;/span&gt;" vertex="1">
           <mxGeometry height="30" width="160" x="650" y="355" as="geometry" />
         </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;" value="IPC link to protective stop module fails" vertex="1">
+          <mxGeometry height="30" width="208" x="492" y="520" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
