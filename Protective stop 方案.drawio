@@ -114,6 +114,9 @@
         <mxCell id="Ou64tn7M2icpnfrlgVQc-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="GMSL/MIPI" vertex="1">
           <mxGeometry height="30" width="60" x="270" y="496" as="geometry" />
         </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Hardware Module" vertex="1">
+          <mxGeometry height="270" width="140" x="470" y="270" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
