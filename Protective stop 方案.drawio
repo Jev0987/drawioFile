@@ -28,7 +28,7 @@
         <mxCell id="KxYHKCQGt7uISxC4XTGY-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Front and back&lt;br&gt;96-Bean Hemispherical Digital LiDAR" vertex="1">
           <mxGeometry height="90" width="230" x="-140" y="345" as="geometry" />
         </mxCell>
-        <mxCell id="KxYHKCQGt7uISxC4XTGY-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;b&gt;INPUT&lt;/b&gt;" vertex="1">
+        <mxCell id="KxYHKCQGt7uISxC4XTGY-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="&lt;b&gt;INPUT&lt;/b&gt;" vertex="1">
           <mxGeometry height="40" width="95" x="-72.5" y="100" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-13" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;strokeWidth=2;fontSize=15;" target="KxYHKCQGt7uISxC4XTGY-12" value="">
@@ -90,6 +90,9 @@
         <mxCell id="UYckWLdVtRh5kDDpAo3n-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Head and Torso Motors" vertex="1">
           <mxGeometry height="122" width="180" x="1050" y="263" as="geometry" />
         </mxCell>
+        <mxCell id="UYckWLdVtRh5kDDpAo3n-27" edge="1" parent="1" source="UYckWLdVtRh5kDDpAo3n-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="KxYHKCQGt7uISxC4XTGY-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=15;" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;Security MCU&lt;/span&gt;" vertex="1">
           <mxGeometry height="82" width="260" x="250" y="600" as="geometry" />
         </mxCell>
@@ -105,7 +108,7 @@
         <mxCell id="UYckWLdVtRh5kDDpAo3n-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontSize=15;" value="Canbus" vertex="1">
           <mxGeometry height="30" width="60" x="935" y="435" as="geometry" />
         </mxCell>
-        <mxCell id="UYckWLdVtRh5kDDpAo3n-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;b&gt;LOGIC&lt;/b&gt;" vertex="1">
+        <mxCell id="UYckWLdVtRh5kDDpAo3n-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="&lt;b&gt;LOGIC&lt;/b&gt;" vertex="1">
           <mxGeometry height="40" width="95" x="462.5" y="100" as="geometry" />
         </mxCell>
       </root>
