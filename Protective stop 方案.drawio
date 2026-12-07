@@ -120,7 +120,7 @@
         <mxCell id="Ou64tn7M2icpnfrlgVQc-13" edge="1" parent="1" source="Ou64tn7M2icpnfrlgVQc-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;startArrow=classic;startFill=1;" target="Ou64tn7M2icpnfrlgVQc-12">
           <mxGeometry relative="1" x="-0.0043" as="geometry" />
         </mxCell>
-        <mxCell id="Ou64tn7M2icpnfrlgVQc-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;" value="&lt;div&gt;&lt;span style=&quot;font-size: 15px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Sensor Frame Rate Monitor&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;" value="&lt;div&gt;&lt;span style=&quot;font-size: 15px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Sensor frame rate Monitor&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="210" width="140" x="414" y="300" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-16" edge="1" parent="1" source="Ou64tn7M2icpnfrlgVQc-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;" target="Ou64tn7M2icpnfrlgVQc-15">
