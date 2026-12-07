@@ -115,10 +115,10 @@
           <mxGeometry height="30" width="60" x="420" y="290" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=15;" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;Lower computer&lt;br&gt;MCU&lt;/span&gt;" vertex="1">
-          <mxGeometry height="82" width="520" x="250" y="630" as="geometry" />
+          <mxGeometry height="82" width="520" x="250" y="640" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontSize=15;" value="Canbus" vertex="1">
-          <mxGeometry height="30" width="60" x="520" y="590" as="geometry" />
+          <mxGeometry height="30" width="60" x="520" y="600" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontSize=15;" value="Canbus" vertex="1">
           <mxGeometry height="30" width="60" x="820" y="269" as="geometry" />
