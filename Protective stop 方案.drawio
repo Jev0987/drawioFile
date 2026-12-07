@@ -180,6 +180,9 @@
         <mxCell id="Ou64tn7M2icpnfrlgVQc-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;" value="&lt;b&gt;OUTPUT&lt;/b&gt;" vertex="1">
           <mxGeometry height="40" width="110" x="1064" y="110" as="geometry" />
         </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Stop all CAN transmissions&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="250" x="1000" y="575" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
