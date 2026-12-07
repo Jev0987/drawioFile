@@ -120,6 +120,15 @@
         <mxCell id="UYckWLdVtRh5kDDpAo3n-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontSize=15;" value="Canbus" vertex="1">
           <mxGeometry height="30" width="60" x="520" y="590" as="geometry" />
         </mxCell>
+        <mxCell id="UYckWLdVtRh5kDDpAo3n-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontSize=15;" value="Canbus" vertex="1">
+          <mxGeometry height="30" width="60" x="820" y="269" as="geometry" />
+        </mxCell>
+        <mxCell id="UYckWLdVtRh5kDDpAo3n-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontSize=15;" value="Canbus" vertex="1">
+          <mxGeometry height="30" width="60" x="820" y="299" as="geometry" />
+        </mxCell>
+        <mxCell id="UYckWLdVtRh5kDDpAo3n-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=2;fontSize=15;" value="Canbus" vertex="1">
+          <mxGeometry height="30" width="60" x="820" y="329" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
