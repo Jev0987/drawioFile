@@ -82,7 +82,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="Ou64tn7M2icpnfrlgVQc-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="312.5" width="490" x="390" y="248.75" as="geometry" />
+          <mxGeometry height="312.5" width="460" x="390" y="248.75" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-1" edge="1" parent="1" source="Ou64tn7M2icpnfrlgVQc-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;fontSize=15;" target="Ou64tn7M2icpnfrlgVQc-18">
           <mxGeometry relative="1" x="-0.8077" as="geometry">
@@ -121,16 +121,16 @@
           <mxGeometry relative="1" x="-0.0043" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;span style=&quot;font-size: 15px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Sensor FPS detection module&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="110" width="140" x="414" y="300" as="geometry" />
+          <mxGeometry height="210" width="140" x="414" y="300" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-16" edge="1" parent="1" source="Ou64tn7M2icpnfrlgVQc-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;" target="Ou64tn7M2icpnfrlgVQc-15">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Protective Stop Module&lt;/font&gt;" vertex="1">
-          <mxGeometry height="100" width="200" x="660" y="305" as="geometry" />
+          <mxGeometry height="145" width="200" x="630" y="332.5" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="IPC" vertex="1">
-          <mxGeometry height="30" width="60" x="580" y="330" as="geometry" />
+          <mxGeometry height="30" width="60" x="562" y="370" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Motors Driver&lt;/font&gt;" vertex="1">
           <mxGeometry height="100" width="200" x="1080" y="380" as="geometry" />
@@ -139,16 +139,15 @@
           <mxGeometry height="30" width="60" x="890" y="320" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=17;" value="&lt;b&gt;ORIN&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="605" y="248.75" as="geometry" />
+          <mxGeometry height="30" width="60" x="580" y="248.75" as="geometry" />
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Canbus" vertex="1">
           <mxGeometry height="30" width="60" x="890" y="591.25" as="geometry" />
         </mxCell>
-        <mxCell id="Ou64tn7M2icpnfrlgVQc-29" edge="1" parent="1" source="Ou64tn7M2icpnfrlgVQc-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;" target="Ou64tn7M2icpnfrlgVQc-28">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="Ou64tn7M2icpnfrlgVQc-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;EStop module&lt;/span&gt;" vertex="1">
-          <mxGeometry height="110" width="140" x="414" y="430" as="geometry" />
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-29" edge="1" parent="1" source="Ou64tn7M2icpnfrlgVQc-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;" target="Ou64tn7M2icpnfrlgVQc-28">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="484" y="540" as="sourcePoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="Ou64tn7M2icpnfrlgVQc-31" edge="1" parent="1" source="Ou64tn7M2icpnfrlgVQc-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Ou64tn7M2icpnfrlgVQc-30" value="">
           <mxGeometry relative="1" as="geometry" />
