@@ -17,7 +17,7 @@
             <mxPoint x="250.0178304909682" y="465.6625245202408" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="KxYHKCQGt7uISxC4XTGY-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=15;" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;Torso&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-weight: 400; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;RGB&lt;/span&gt;" vertex="1">
+        <mxCell id="KxYHKCQGt7uISxC4XTGY-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=15;" value="&lt;span style=&quot;font-weight: 400; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;RGB&lt;/span&gt;" vertex="1">
           <mxGeometry height="60" width="230" x="-140" y="436" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-8" edge="1" parent="1" source="KxYHKCQGt7uISxC4XTGY-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;fontSize=15;">
@@ -68,12 +68,6 @@
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=15;" value="" vertex="1">
           <mxGeometry height="122" width="180" x="1390" y="310" as="geometry" />
-        </mxCell>
-        <mxCell id="KxYHKCQGt7uISxC4XTGY-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=15;" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;Four chassis-mounted RGBs&lt;br&gt;(front, rear, left and right)&lt;/span&gt;" vertex="1">
-          <mxGeometry height="60" width="230" x="-140" y="660" as="geometry" />
-        </mxCell>
-        <mxCell id="KxYHKCQGt7uISxC4XTGY-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=15;" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;Stereo RGB&lt;/span&gt;" vertex="1">
-          <mxGeometry height="60" width="230" x="-140" y="550" as="geometry" />
         </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-31" edge="1" parent="1" source="KxYHKCQGt7uISxC4XTGY-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="KxYHKCQGt7uISxC4XTGY-11" value="">
           <mxGeometry relative="1" as="geometry" />
