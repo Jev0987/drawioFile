@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net">
+<mxfile host="app.diagrams.net" pages="2">
   <diagram name="第 1 页" id="62X06ApGvtj5ykymEgDN">
     <mxGraphModel dx="2971" dy="1241" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -40,6 +40,9 @@
         <mxCell id="KxYHKCQGt7uISxC4XTGY-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="GMSL/MIPI" vertex="1">
           <mxGeometry height="30" width="60" x="130" y="478" as="geometry" />
         </mxCell>
+        <mxCell id="17z4blraQtwPhBrpdDAZ-3" edge="1" parent="1" source="KxYHKCQGt7uISxC4XTGY-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UYckWLdVtRh5kDDpAo3n-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="KxYHKCQGt7uISxC4XTGY-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=16;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;FET Driver&lt;/span&gt;" vertex="1">
           <mxGeometry height="82" width="190" x="580" y="600" as="geometry" />
         </mxCell>
@@ -50,13 +53,13 @@
           <mxGeometry height="286" width="260" x="250" y="252" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Arm Motors" vertex="1">
-          <mxGeometry height="122" width="180" x="1050" y="120" as="geometry" />
+          <mxGeometry height="122" width="180" x="1260" y="223" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Chassis&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;Motors&lt;/span&gt;" vertex="1">
-          <mxGeometry height="122" width="180" x="1050" y="410" as="geometry" />
+          <mxGeometry height="90" width="180" x="1260" y="596" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Head and Torso Motors" vertex="1">
-          <mxGeometry height="122" width="180" x="1050" y="263" as="geometry" />
+          <mxGeometry height="122" width="180" x="1260" y="409" as="geometry" />
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-27" edge="1" parent="1" source="UYckWLdVtRh5kDDpAo3n-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="KxYHKCQGt7uISxC4XTGY-26" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -69,6 +72,47 @@
         </mxCell>
         <mxCell id="UYckWLdVtRh5kDDpAo3n-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=22;" value="&lt;b&gt;LOGIC&lt;/b&gt;" vertex="1">
           <mxGeometry height="40" width="95" x="462.5" y="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="dwnI1H4sv-KHyST-VchD" name="第 2 页">
+    <mxGraphModel dx="2392" dy="906" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-1" edge="1" parent="1" source="Ou64tn7M2icpnfrlgVQc-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.004;entryY=0.184;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;fontSize=15;">
+          <mxGeometry relative="1" x="-0.4728" as="geometry">
+            <mxPoint x="390" y="300.69556451612914" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;fontStyle=1" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;RGB-D&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="230" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-3" edge="1" parent="1" source="Ou64tn7M2icpnfrlgVQc-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.854;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390.0178304909682" y="525.6625245202408" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontStyle=1;fontSize=15;" value="&lt;span style=&quot;font-weight: 400; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;RGB&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="230" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-5" edge="1" parent="1" source="Ou64tn7M2icpnfrlgVQc-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;fontSize=15;">
+          <mxGeometry relative="1" x="-0.4025" as="geometry">
+            <mxPoint x="390" y="407.29999999999995" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=15;" value="Front and back&lt;br&gt;96-Bean Hemispherical Digital LiDAR" vertex="1">
+          <mxGeometry height="90" width="230" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="USB" vertex="1">
+          <mxGeometry height="30" width="60" x="270" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ETH" vertex="1">
+          <mxGeometry height="30" width="60" x="270" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou64tn7M2icpnfrlgVQc-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="GMSL/MIPI" vertex="1">
+          <mxGeometry height="30" width="60" x="270" y="496" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
