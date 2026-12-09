@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="dvBAVIQs6ZOBJ6WZ4y5C-11" parent="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontColor=#212529;fontSize=28;fontStyle=1;" value="SF01 速度控制｜编码器故障触发与 UI 提示" vertex="1">
+        <mxCell id="dvBAVIQs6ZOBJ6WZ4y5C-11" parent="1" style="text;html=0;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontColor=#212529;fontSize=28;fontStyle=1;" value="SF01 速度控制｜编码器故障触发" vertex="1">
           <mxGeometry height="48" width="940" x="281" y="930" as="geometry" />
         </mxCell>
         <mxCell id="dvBAVIQs6ZOBJ6WZ4y5C-12" parent="1" style="rounded=1;arcSize=7;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#212529;strokeWidth=2;fontColor=#212529;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=21;" value="UI 提示（遥控&amp;胸口屏幕）" vertex="1">
