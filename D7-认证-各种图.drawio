@@ -116,7 +116,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="4o8Qwwy27E1CD8a9m4Sr-14" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontColor=#212529;fontSize=17;fontStyle=0;" value="恢复指令" vertex="1">
-          <mxGeometry height="27" width="96" x="408" y="550" as="geometry" />
+          <mxGeometry height="27" width="96" x="408" y="541" as="geometry" />
         </mxCell>
         <mxCell id="4o8Qwwy27E1CD8a9m4Sr-15" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontColor=#212529;fontSize=17;fontStyle=0;" value="ACK" vertex="1">
           <mxGeometry height="27" width="55" x="627.5" y="438" as="geometry" />
@@ -127,8 +127,8 @@
         <mxCell id="DmkmgC_CJG4HW4ZdE2Li-2" edge="1" parent="1" source="DmkmgC_CJG4HW4ZdE2Li-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;" target="4o8Qwwy27E1CD8a9m4Sr-5" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="DmkmgC_CJG4HW4ZdE2Li-1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#212529;strokeWidth=2;fontColor=#212529;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=21;" value="Low computer MCU" vertex="1">
-          <mxGeometry height="54" width="238" x="280" y="465" as="geometry" />
+        <mxCell id="DmkmgC_CJG4HW4ZdE2Li-1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#212529;strokeWidth=2;fontColor=#212529;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=21;" value="下位机 MCU" vertex="1">
+          <mxGeometry height="54" width="218" x="290" y="465" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
