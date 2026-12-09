@@ -89,7 +89,7 @@
         <mxCell id="4o8Qwwy27E1CD8a9m4Sr-5" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#212529;strokeWidth=2;fontColor=#212529;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=21;" value="轮毂 MCU" vertex="1">
           <mxGeometry height="54" width="218" x="290" y="494.5" as="geometry" />
         </mxCell>
-        <mxCell id="4o8Qwwy27E1CD8a9m4Sr-6" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#212529;strokeWidth=2;fontColor=#212529;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=21;" value="轮毂 0 类锁" vertex="1">
+        <mxCell id="4o8Qwwy27E1CD8a9m4Sr-6" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#212529;strokeWidth=2;fontColor=#212529;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=21;" value="轮毂 1 类锁" vertex="1">
           <mxGeometry height="54" width="218" x="290" y="635.5" as="geometry" />
         </mxCell>
         <mxCell id="4o8Qwwy27E1CD8a9m4Sr-7" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#212529;strokeWidth=2;fontColor=#212529;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=21;" value="轮毂" vertex="1">
