@@ -128,7 +128,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="4hHYqQVh3NM84qJBhPs_" name="软件架构图">
-    <mxGraphModel dx="1189" dy="711" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2016" dy="711" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -146,6 +146,12 @@
         </mxCell>
         <mxCell id="IZl7uE-PLgS6MOV1KUbZ-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Navigation&lt;/b&gt;&lt;/span&gt;" vertex="1">
           <mxGeometry height="40" width="150" x="640" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="IZl7uE-PLgS6MOV1KUbZ-5" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-23" y="330" as="sourcePoint" />
+            <mxPoint x="827" y="330" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
