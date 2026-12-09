@@ -263,6 +263,9 @@
         <mxCell id="wTEI0BzAQ11FMQGhA_se-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;strokeWidth=2;fontSize=16;" value="协议栈模块" vertex="1">
           <mxGeometry height="90" width="272" x="274" y="390" as="geometry" />
         </mxCell>
+        <mxCell id="wTEI0BzAQ11FMQGhA_se-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;strokeWidth=2;fontSize=16;" value="协议栈模块" vertex="1">
+          <mxGeometry height="90" width="200" x="590" y="240" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
