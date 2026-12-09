@@ -234,6 +234,9 @@
         <mxCell id="IZl7uE-PLgS6MOV1KUbZ-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Motor&lt;/b&gt;&lt;/span&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="480" y="940" as="geometry" />
         </mxCell>
+        <mxCell id="IZl7uE-PLgS6MOV1KUbZ-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Encoder&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="610" y="940" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
