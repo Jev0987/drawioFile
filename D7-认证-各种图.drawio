@@ -248,7 +248,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="wTEI0BzAQ11FMQGhA_se-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="遥控APP控制" vertex="1">
+        <mxCell id="wTEI0BzAQ11FMQGhA_se-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;strokeWidth=2;fontSize=16;" value="遥控APP控制" vertex="1">
           <mxGeometry height="90" width="140" x="80" y="240" as="geometry" />
         </mxCell>
       </root>
