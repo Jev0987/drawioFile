@@ -275,7 +275,7 @@
         <mxCell id="wTEI0BzAQ11FMQGhA_se-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;strokeWidth=2;fontSize=16;" value="保护模块" vertex="1">
           <mxGeometry height="240" width="83" x="940" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="wTEI0BzAQ11FMQGhA_se-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;strokeWidth=2;fontSize=16;" value="RTOS/Linux" vertex="1">
+        <mxCell id="wTEI0BzAQ11FMQGhA_se-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;strokeWidth=2;fontSize=16;" value="RTOS&amp;amp;Linux" vertex="1">
           <mxGeometry height="60" width="943" x="80" y="520" as="geometry" />
         </mxCell>
         <mxCell id="wTEI0BzAQ11FMQGhA_se-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;strokeWidth=2;fontSize=16;" value="传感器驱动" vertex="1">
