@@ -149,7 +149,7 @@
         </mxCell>
         <mxCell id="IZl7uE-PLgS6MOV1KUbZ-5" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-23" y="330" as="sourcePoint" />
+            <mxPoint x="-90" y="330" as="sourcePoint" />
             <mxPoint x="827" y="330" as="targetPoint" />
           </mxGeometry>
         </mxCell>
