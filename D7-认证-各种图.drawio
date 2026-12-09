@@ -128,7 +128,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="4hHYqQVh3NM84qJBhPs_" name="软件架构图">
-    <mxGraphModel dx="2877" dy="1226" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3304" dy="1481" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -154,7 +154,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IZl7uE-PLgS6MOV1KUbZ-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;Business Layer&lt;/font&gt;&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="240" x="-270" y="240" as="geometry" />
+          <mxGeometry height="30" width="240" x="-280" y="240" as="geometry" />
         </mxCell>
         <mxCell id="IZl7uE-PLgS6MOV1KUbZ-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;RemoteControl Communication Module&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="110" width="180" x="80" y="390" as="geometry" />
@@ -191,6 +191,9 @@
         </mxCell>
         <mxCell id="IZl7uE-PLgS6MOV1KUbZ-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;PuduOS Layer&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="240" x="970" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="IZl7uE-PLgS6MOV1KUbZ-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;Android&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="240" x="-280" y="670" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
