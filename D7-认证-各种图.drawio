@@ -437,7 +437,7 @@
         <mxCell id="sdk" parent="orin" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="执行器 SDK" vertex="1">
           <mxGeometry height="50" width="196" x="314" y="216" as="geometry" />
         </mxCell>
-        <mxCell id="rk" parent="logic" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=0;container=1;collapsible=0;verticalAlign=top;align=left;spacingLeft=10;spacingTop=5;fontStyle=1;fontSize=17;" value="RK3588  ·  VehicleService" vertex="1">
+        <mxCell id="rk" parent="logic" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=0;container=1;collapsible=0;verticalAlign=top;align=left;spacingLeft=10;spacingTop=5;fontStyle=1;fontSize=17;" value="RK3588" vertex="1">
           <mxGeometry height="118" width="696" x="84" y="456" as="geometry" />
         </mxCell>
         <mxCell id="hb" parent="rk" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;fontSize=13;" value="与图传遥控器收发心跳&#xa;WebSocket PING / PONG" vertex="1">
