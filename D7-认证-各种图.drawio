@@ -240,7 +240,7 @@
         <mxCell id="IZl7uE-PLgS6MOV1KUbZ-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=16;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Battery&amp;amp;Safety MCU&lt;/b&gt;&lt;/span&gt;" vertex="1">
           <mxGeometry height="40" width="320" x="827" y="870" as="geometry" />
         </mxCell>
-        <mxCell id="V2hyopa1DB2vLVElBV6i-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=16;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Remote Input&lt;/b&gt;&lt;/span&gt;" vertex="1">
+        <mxCell id="V2hyopa1DB2vLVElBV6i-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=16;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Sky-end image transmission module&lt;/b&gt;&lt;/span&gt;" vertex="1">
           <mxGeometry height="40" width="140" x="260" y="940" as="geometry" />
         </mxCell>
       </root>
