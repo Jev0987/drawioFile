@@ -441,7 +441,7 @@
           <mxGeometry height="50" width="189.7887323943662" x="319.4594366197183" y="116" as="geometry" />
         </mxCell>
         <mxCell id="can" parent="orin" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;text;fillColor=none;strokeColor=none;fontSize=13;" value="CAN" vertex="1">
-          <mxGeometry height="25" width="50.35211267605634" x="499.6478873239437" y="112" as="geometry" />
+          <mxGeometry height="25" width="50.35211267605634" x="517.9978873239437" y="113" as="geometry" />
         </mxCell>
         <mxCell id="rk" parent="logic" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=0;container=1;collapsible=0;verticalAlign=top;align=left;spacingLeft=10;spacingTop=5;fontStyle=1;fontSize=17;" value="RK3588" vertex="1">
           <mxGeometry height="118" width="696" x="84" y="456" as="geometry" />
