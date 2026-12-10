@@ -446,13 +446,13 @@
         <mxCell id="rk" parent="logic" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=0;container=1;collapsible=0;verticalAlign=top;align=left;spacingLeft=10;spacingTop=5;fontStyle=1;fontSize=17;" value="RK3588" vertex="1">
           <mxGeometry height="118" width="696" x="84" y="456" as="geometry" />
         </mxCell>
-        <mxCell id="hb" parent="rk" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;fontSize=13;" value="与图传遥控器收发心跳&#xa;WebSocket PING / PONG" vertex="1">
+        <mxCell id="hb" parent="rk" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;fontSize=13;" value="Remote control heartbeat&#xa;WebSocket PING / PONG" vertex="1">
           <mxGeometry height="58" width="177" x="21" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="owner" parent="rk" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=14;" value="业务模块选定唯一控制源&#xa;通信模块通知遥控器时切换控制权" vertex="1">
+        <mxCell id="owner" parent="rk" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=14;" value="Select one control source.&#xa;Control transfers when the remote&#xa;is notified" vertex="1">
           <mxGeometry height="58" width="236" x="227" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="send" parent="rk" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=14;" value="处理选中控制源的业务&#xa;下发运动指令" vertex="1">
+        <mxCell id="send" parent="rk" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=14;" value="Process requess from the active source and send motion commands" vertex="1">
           <mxGeometry height="58" width="184" x="492" y="40" as="geometry" />
         </mxCell>
         <mxCell id="vtx" parent="logic" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="VTX" vertex="1">
