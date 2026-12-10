@@ -425,10 +425,10 @@
         <mxCell id="orin" parent="logic" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=0;container=1;collapsible=0;verticalAlign=top;align=left;spacingLeft=10;spacingTop=5;fontStyle=1;fontSize=18;" value="ORIN" vertex="1">
           <mxGeometry height="340" width="550" x="230" y="76" as="geometry" />
         </mxCell>
-        <mxCell id="pair" parent="orin" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="读取 VTX 状态&#xa;确认图传配对" vertex="1">
+        <mxCell id="pair" parent="orin" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="Check VTX status" vertex="1">
           <mxGeometry height="62" width="173.3274647887324" x="21.302816901408452" y="174" as="geometry" />
         </mxCell>
-        <mxCell id="wifi" parent="orin" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="Wi-Fi 单元&#xa;与 VR 控制器配对" vertex="1">
+        <mxCell id="wifi" parent="orin" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="Pair with VR controller over Wi-Fi" vertex="1">
           <mxGeometry height="62" width="173.3274647887324" x="21.302816901408452" y="63" as="geometry" />
         </mxCell>
         <mxCell id="28D4BZD6DLpEDR6Ft0si-4" edge="1" parent="orin" source="algo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=1.4;" target="sdk">
@@ -507,9 +507,9 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="pair-hb" edge="1" parent="1" source="pair" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=1.4;strokeColor=#111111;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="hb">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry relative="1" x="-0.0058" as="geometry">
             <Array as="points">
-              <mxPoint x="578.5" y="397" />
+              <mxPoint x="574.97" y="397" />
               <mxPoint x="289" y="397" />
               <mxPoint x="289" y="543" />
             </Array>
