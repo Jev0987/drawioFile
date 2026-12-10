@@ -337,7 +337,7 @@
         <mxCell id="YNslD-1cXhwHNv64hRdL-9" parent="YNslD-1cXhwHNv64hRdL-7" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;" value="业务处理" vertex="1">
           <mxGeometry height="53" width="150" x="21" y="146" as="geometry" />
         </mxCell>
-        <mxCell id="YNslD-1cXhwHNv64hRdL-10" parent="YNslD-1cXhwHNv64hRdL-7" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;" value="控制指令下发" vertex="1">
+        <mxCell id="YNslD-1cXhwHNv64hRdL-10" parent="YNslD-1cXhwHNv64hRdL-7" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;" value="鉴权和控制指令下发" vertex="1">
           <mxGeometry height="53" width="147" x="201" y="146" as="geometry" />
         </mxCell>
         <mxCell id="YNslD-1cXhwHNv64hRdL-11" parent="YNslD-1cXhwHNv64hRdL-3" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;" value="VTX" vertex="1">
