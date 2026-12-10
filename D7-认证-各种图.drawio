@@ -310,6 +310,126 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="YNslD-1cXhwHNv64hRdL-1" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;container=1;collapsible=0;recursiveResize=0;rounded=0;arcSize=9;align=center;verticalAlign=top;spacingTop=20;fontSize=17;" value="INPUT" vertex="1">
+          <mxGeometry height="482" width="198" x="60" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-2" parent="YNslD-1cXhwHNv64hRdL-1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;" value="Remote control" vertex="1">
+          <mxGeometry height="55" width="148" x="25" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-3" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;container=1;collapsible=0;recursiveResize=0;rounded=0;arcSize=9;align=center;verticalAlign=top;spacingTop=20;fontSize=17;" value="LOGIC" vertex="1">
+          <mxGeometry height="482" width="789" x="297" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-4" parent="YNslD-1cXhwHNv64hRdL-3" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;container=1;collapsible=0;recursiveResize=0;rounded=1;arcSize=9;align=center;verticalAlign=top;spacingTop=8;fontSize=16;" value="Orin" vertex="1">
+          <mxGeometry height="250" width="197" x="159" y="137" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-5" parent="YNslD-1cXhwHNv64hRdL-4" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;" value="读取 VTX 配对结果" vertex="1">
+          <mxGeometry height="55" width="159" x="19" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-6" parent="YNslD-1cXhwHNv64hRdL-4" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;" value="执行控制指令" vertex="1">
+          <mxGeometry height="42" width="159" x="19" y="197" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-7" parent="YNslD-1cXhwHNv64hRdL-3" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;container=1;collapsible=0;recursiveResize=0;rounded=1;arcSize=9;align=center;verticalAlign=top;spacingTop=8;fontSize=16;" value="RK3588" vertex="1">
+          <mxGeometry height="250" width="369" x="399" y="137" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-8" parent="YNslD-1cXhwHNv64hRdL-7" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;" value="配对成功后，与遥控端建立心跳" vertex="1">
+          <mxGeometry height="55" width="321" x="24" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-9" parent="YNslD-1cXhwHNv64hRdL-7" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;" value="业务处理" vertex="1">
+          <mxGeometry height="53" width="150" x="21" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-10" parent="YNslD-1cXhwHNv64hRdL-7" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;" value="控制指令下发" vertex="1">
+          <mxGeometry height="53" width="147" x="201" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-11" parent="YNslD-1cXhwHNv64hRdL-3" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;" value="VTX" vertex="1">
+          <mxGeometry height="75" width="87" x="25" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-12" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;container=1;collapsible=0;recursiveResize=0;rounded=0;arcSize=9;align=center;verticalAlign=top;spacingTop=20;fontSize=17;" value="OUTPUT" vertex="1">
+          <mxGeometry height="482" width="318" x="1125" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-13" parent="YNslD-1cXhwHNv64hRdL-12" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;container=1;collapsible=0;recursiveResize=0;align=left;spacingLeft=14;" value="Joint Modules" vertex="1">
+          <mxGeometry height="84" width="274" x="23" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-14" parent="YNslD-1cXhwHNv64hRdL-13" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=0;align=center;verticalAlign=middle;" value="Brake" vertex="1">
+          <mxGeometry height="38" width="85" x="189" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-15" parent="YNslD-1cXhwHNv64hRdL-12" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;" value="Wheels&#xa;Motor Driver" vertex="1">
+          <mxGeometry height="119" width="121" x="23" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-16" parent="YNslD-1cXhwHNv64hRdL-12" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;rounded=1;arcSize=12;align=center;verticalAlign=middle;spacing=3;" value="Wheels&#xa;Motor" vertex="1">
+          <mxGeometry height="119" width="114" x="183" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-17" edge="1" parent="1" source="YNslD-1cXhwHNv64hRdL-2" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.25;startArrow=classic;endArrow=classic;endFill=1;startFill=1;endSize=8;startSize=8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="YNslD-1cXhwHNv64hRdL-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-18" edge="1" parent="1" source="YNslD-1cXhwHNv64hRdL-11" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.25;startArrow=classic;endArrow=classic;endFill=1;startFill=1;endSize=8;startSize=8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="YNslD-1cXhwHNv64hRdL-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-19" edge="1" parent="1" source="YNslD-1cXhwHNv64hRdL-5" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.25;startArrow=none;endArrow=classic;endFill=1;startFill=1;endSize=8;startSize=8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="YNslD-1cXhwHNv64hRdL-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-20" edge="1" parent="1" source="YNslD-1cXhwHNv64hRdL-2" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.25;startArrow=classic;endArrow=classic;endFill=1;startFill=1;endSize=8;startSize=8;dashed=1;dashPattern=5 4;exitX=0.5;exitY=0;entryX=0.82;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="YNslD-1cXhwHNv64hRdL-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="159" y="299" />
+              <mxPoint x="983.22" y="299" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-21" edge="1" parent="1" source="YNslD-1cXhwHNv64hRdL-8" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.25;startArrow=none;endArrow=classic;endFill=1;startFill=1;endSize=8;startSize=8;exitX=0.22429906542056074;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="YNslD-1cXhwHNv64hRdL-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-22" edge="1" parent="1" source="YNslD-1cXhwHNv64hRdL-8" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.25;startArrow=none;endArrow=classic;endFill=1;startFill=1;endSize=8;startSize=8;exitX=0.780373831775701;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="YNslD-1cXhwHNv64hRdL-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-23" edge="1" parent="1" source="YNslD-1cXhwHNv64hRdL-10" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.25;startArrow=none;endArrow=classic;endFill=1;startFill=1;endSize=8;startSize=8;exitX=0.5;exitY=1;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="YNslD-1cXhwHNv64hRdL-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="970.5" y="565" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-24" edge="1" parent="1" source="YNslD-1cXhwHNv64hRdL-6" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.25;startArrow=none;endArrow=classic;endFill=1;startFill=1;endSize=8;startSize=8;exitX=0.53;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="YNslD-1cXhwHNv64hRdL-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="559.27" y="631" />
+              <mxPoint x="1099" y="631" />
+              <mxPoint x="1099" y="376" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-25" edge="1" parent="1" source="YNslD-1cXhwHNv64hRdL-6" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.25;startArrow=none;endArrow=classic;endFill=1;startFill=1;endSize=8;startSize=8;exitX=0.47;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="YNslD-1cXhwHNv64hRdL-15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="549.73" y="643" />
+              <mxPoint x="1108" y="643" />
+              <mxPoint x="1108" y="558.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-26" edge="1" parent="1" source="YNslD-1cXhwHNv64hRdL-15" style="edgeStyle=none;rounded=0;strokeColor=#000000;strokeWidth=1.25;startArrow=classic;endArrow=classic;endFill=1;startFill=1;endSize=8;startSize=8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="YNslD-1cXhwHNv64hRdL-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-27" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=13;" value="RF 2.4G/5.8G" vertex="1">
+          <mxGeometry height="28" width="110" x="223" y="379" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-28" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=13;" value="设备连接" vertex="1">
+          <mxGeometry height="25" width="117" x="383" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-29" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=13;" value="遥控端 ↔ RK3588 心跳（经 VTX）" vertex="1">
+          <mxGeometry height="23" width="250" x="516" y="272" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-30" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=13;" value="心跳有效" vertex="1">
+          <mxGeometry height="24" width="110" x="826" y="466" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-31" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=13;" value="RK3588 → Orin" vertex="1">
+          <mxGeometry height="23" width="173" x="728" y="568" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-32" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=13;" value="CAN" vertex="1">
+          <mxGeometry height="22" width="66" x="1089" y="349" as="geometry" />
+        </mxCell>
+        <mxCell id="YNslD-1cXhwHNv64hRdL-33" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.25;text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=13;" value="CAN" vertex="1">
+          <mxGeometry height="22" width="52" x="1100" y="533" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
