@@ -435,10 +435,10 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="algo" parent="orin" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="Algorithm Module&#xa;(Exclusive Control Mode)" vertex="1">
-          <mxGeometry height="70" width="222.71126760563382" x="281.77816901408454" y="223" as="geometry" />
+          <mxGeometry height="70" width="222.71126760563382" x="302.9981690140845" y="222" as="geometry" />
         </mxCell>
         <mxCell id="sdk" parent="orin" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="Actuator SDK" vertex="1">
-          <mxGeometry height="50" width="189.7887323943662" x="298.23943661971833" y="116" as="geometry" />
+          <mxGeometry height="50" width="189.7887323943662" x="319.4594366197183" y="116" as="geometry" />
         </mxCell>
         <mxCell id="can" parent="orin" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;text;fillColor=none;strokeColor=none;fontSize=13;" value="CAN" vertex="1">
           <mxGeometry height="25" width="50.35211267605634" x="499.6478873239437" y="112" as="geometry" />
@@ -528,10 +528,20 @@
           <mxGeometry height="24" width="92" x="590" y="360" as="geometry" />
         </mxCell>
         <mxCell id="28D4BZD6DLpEDR6Ft0si-5" edge="1" parent="1" source="sdk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=1.4;" target="28D4BZD6DLpEDR6Ft0si-2">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="235" />
+              <mxPoint x="1060" y="184.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="28D4BZD6DLpEDR6Ft0si-6" edge="1" parent="1" source="sdk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=1.4;" target="driver">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="235" />
+              <mxPoint x="1060" y="345.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
