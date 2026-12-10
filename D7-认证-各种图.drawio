@@ -431,7 +431,7 @@
         <mxCell id="wifi" parent="orin" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="Wi-Fi 单元&#xa;与 VR 控制器配对" vertex="1">
           <mxGeometry height="62" width="179" x="22" y="63" as="geometry" />
         </mxCell>
-        <mxCell id="algo" parent="orin" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="Algorithm Module&#xa;(Single Mode)" vertex="1">
+        <mxCell id="algo" parent="orin" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="Algorithm Module&#xa;(Exclusive Control Mode)" vertex="1">
           <mxGeometry height="70" width="230" x="297" y="59" as="geometry" />
         </mxCell>
         <mxCell id="sdk" parent="orin" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="Actuator SDK" vertex="1">
