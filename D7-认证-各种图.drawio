@@ -223,25 +223,25 @@
           <mxGeometry height="30" width="240" x="-240" y="920" as="geometry" />
         </mxCell>
         <mxCell id="IZl7uE-PLgS6MOV1KUbZ-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=16;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Low computer MCU&lt;/b&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="320" x="80" y="870" as="geometry" />
+          <mxGeometry height="40" width="465" x="80" y="870" as="geometry" />
         </mxCell>
         <mxCell id="IZl7uE-PLgS6MOV1KUbZ-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=16;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Motor MCU&lt;/b&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="250" x="480" y="870" as="geometry" />
+          <mxGeometry height="40" width="250" x="640" y="870" as="geometry" />
         </mxCell>
         <mxCell id="IZl7uE-PLgS6MOV1KUbZ-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=16;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;IMU&lt;/b&gt;&lt;/span&gt;" vertex="1">
           <mxGeometry height="40" width="170" x="80" y="940" as="geometry" />
         </mxCell>
         <mxCell id="IZl7uE-PLgS6MOV1KUbZ-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=16;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Motor&lt;/b&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="120" x="480" y="940" as="geometry" />
+          <mxGeometry height="40" width="120" x="640" y="940" as="geometry" />
         </mxCell>
         <mxCell id="IZl7uE-PLgS6MOV1KUbZ-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=16;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Encoder&lt;/b&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="120" x="610" y="940" as="geometry" />
+          <mxGeometry height="40" width="120" x="770" y="940" as="geometry" />
         </mxCell>
         <mxCell id="IZl7uE-PLgS6MOV1KUbZ-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=16;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Battery&amp;amp;Safety MCU&lt;/b&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="320" x="827" y="870" as="geometry" />
+          <mxGeometry height="40" width="320" x="987" y="870" as="geometry" />
         </mxCell>
         <mxCell id="V2hyopa1DB2vLVElBV6i-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=2;fontSize=16;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Sky-end image transmission module&lt;/b&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="40" width="140" x="260" y="940" as="geometry" />
+          <mxGeometry height="40" width="271" x="274" y="940" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
