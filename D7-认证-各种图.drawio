@@ -406,7 +406,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="控制架构" id="3YKL9Bx93L4ulHhxhUAg">
-    <mxGraphModel dx="1636" dy="963" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1360" pageHeight="675" background="#ffffff" math="0" shadow="0">
+    <mxGraphModel dx="1358" dy="799" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1360" pageHeight="675" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -455,7 +455,7 @@
         <mxCell id="output" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=0;container=1;collapsible=0;verticalAlign=top;spacingTop=12;fontStyle=1;fontSize=20;" value="OUTPUT" vertex="1">
           <mxGeometry height="598" width="248" x="1072" y="18" as="geometry" />
         </mxCell>
-        <mxCell id="joint" parent="output" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="Joint Module" vertex="1">
+        <mxCell id="joint" parent="output" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="" vertex="1">
           <mxGeometry height="56" width="199" x="24" y="208" as="geometry" />
         </mxCell>
         <mxCell id="driver" parent="output" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="Wheels Motor Driver" vertex="1">
@@ -463,6 +463,12 @@
         </mxCell>
         <mxCell id="wheel" parent="output" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=1;arcSize=12;fontSize=15;" value="Wheels Motor" vertex="1">
           <mxGeometry height="56" width="199" x="24" y="479" as="geometry" />
+        </mxCell>
+        <mxCell id="28D4BZD6DLpEDR6Ft0si-1" parent="output" style="whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Brake&lt;/font&gt;" vertex="1">
+          <mxGeometry height="34" width="69" x="154" y="222" as="geometry" />
+        </mxCell>
+        <mxCell id="28D4BZD6DLpEDR6Ft0si-2" parent="output" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(17, 17, 17); font-family: &amp;quot;Microsoft YaHei&amp;quot;; font-size: 15px;&quot;&gt;Joint Module&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="125" x="26" y="224" as="geometry" />
         </mxCell>
         <mxCell id="rf" parent="1" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;text;fillColor=none;strokeColor=none;fontSize=13;" value="RF" vertex="1">
           <mxGeometry height="25" width="55" x="216" y="269" as="geometry" />
