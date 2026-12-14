@@ -449,6 +449,9 @@
         <mxCell id="CObCHxVMXNPIxldNVL66-1" parent="orin" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontSize=14;fontFamily=Microsoft YaHei;" value="heartbeat" vertex="1">
           <mxGeometry height="24" width="92" x="5.000000000000011" y="307" as="geometry" />
         </mxCell>
+        <mxCell id="CObCHxVMXNPIxldNVL66-2" parent="orin" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontSize=14;fontFamily=Microsoft YaHei;" value="vr paring request" vertex="1">
+          <mxGeometry height="24" width="125" x="212.5" y="63" as="geometry" />
+        </mxCell>
         <mxCell id="rk" parent="logic" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=0;container=1;collapsible=0;verticalAlign=top;align=left;spacingLeft=10;spacingTop=5;fontStyle=1;fontSize=17;" value="RK3588" vertex="1">
           <mxGeometry height="118" width="696" x="84" y="456" as="geometry" />
         </mxCell>
