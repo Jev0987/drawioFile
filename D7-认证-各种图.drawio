@@ -553,16 +553,10 @@
     </mxGraphModel>
   </diagram>
   <diagram name="图传遥控心跳与停车" id="LAsD93HMz_mx1nJ7o_79">
-    <mxGraphModel grid="0" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1040" pageHeight="780" background="#ffffff" math="0" shadow="0">
+    <mxGraphModel dx="1636" dy="963" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1040" pageHeight="780" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" style="html=0;whiteSpace=wrap;strokeWidth=1.4;strokeColor=#171717;fillColor=#ffffff;fontColor=#111111;fontFamily=Microsoft YaHei;text;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontSize=26;" value="图传遥控器与 VehicleService 的心跳" vertex="1">
-          <mxGeometry height="42" width="850" x="36" y="17" as="geometry" />
-        </mxCell>
-        <mxCell id="sub" parent="1" style="html=0;whiteSpace=wrap;strokeWidth=1.4;strokeColor=#171717;fillColor=#ffffff;fontColor=#111111;fontFamily=Microsoft YaHei;text;strokeColor=none;fillColor=none;align=left;fontSize=16;" value="图传配对后，遥控器通过 VTX 数传通道连接 RK3588 上的 VehicleService。" vertex="1">
-          <mxGeometry height="29" width="940" x="37" y="61" as="geometry" />
-        </mxCell>
         <mxCell id="a" parent="1" style="html=0;whiteSpace=wrap;strokeWidth=1.4;strokeColor=#171717;fillColor=#ffffff;fontColor=#111111;fontFamily=Microsoft YaHei;rounded=1;arcSize=12;fontSize=16;" value="Remote Control&#xa;图传遥控器" vertex="1">
           <mxGeometry height="92" width="260" x="90" y="128" as="geometry" />
         </mxCell>
@@ -615,9 +609,6 @@
         </mxCell>
         <mxCell id="exec-stopped" edge="1" parent="1" source="exec" style="edgeStyle=none;rounded=0;strokeWidth=1.5;strokeColor=#171717;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="stopped">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="note" parent="1" style="html=0;whiteSpace=wrap;strokeWidth=1.4;strokeColor=#171717;fillColor=#ffffff;fontColor=#111111;fontFamily=Microsoft YaHei;text;strokeColor=none;fillColor=none;align=left;fontSize=14;" value="已确认：VehicleService 收到会话 PING 后校验 sessionId 并回应 PONG。超时停车为目标设计，判定阈值及实车零速保持待验证。" vertex="1">
-          <mxGeometry height="45" width="970" x="37" y="709" as="geometry" />
         </mxCell>
         <mxCell id="a-b" edge="1" parent="1" source="a" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=1.4;strokeColor=#111111;exitX=1;exitY=0.25;entryX=0;entryY=0.25;exitPerimeter=0;entryPerimeter=0;" target="b">
           <mxGeometry relative="1" as="geometry" />
