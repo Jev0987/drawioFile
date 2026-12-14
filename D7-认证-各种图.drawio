@@ -446,6 +446,9 @@
         <mxCell id="vrpair" parent="orin" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontSize=14;fontFamily=Microsoft YaHei;" value="paring status" vertex="1">
           <mxGeometry height="24" width="92" x="5" y="276" as="geometry" />
         </mxCell>
+        <mxCell id="CObCHxVMXNPIxldNVL66-1" parent="orin" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontSize=14;fontFamily=Microsoft YaHei;" value="heartbeat" vertex="1">
+          <mxGeometry height="24" width="92" x="5.000000000000011" y="307" as="geometry" />
+        </mxCell>
         <mxCell id="rk" parent="logic" style="html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fillColor=#ffffff;strokeColor=#161616;fontColor=#111111;strokeWidth=1.3;rounded=0;container=1;collapsible=0;verticalAlign=top;align=left;spacingLeft=10;spacingTop=5;fontStyle=1;fontSize=17;" value="RK3588" vertex="1">
           <mxGeometry height="118" width="696" x="84" y="456" as="geometry" />
         </mxCell>
@@ -509,8 +512,8 @@
         <mxCell id="owner-send" edge="1" parent="1" source="owner" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=1.4;strokeColor=#111111;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="send" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="pair-hb" edge="1" parent="1" source="pair" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=1.4;strokeColor=#111111;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="hb">
-          <mxGeometry relative="1" x="-0.0058" as="geometry">
+        <mxCell id="pair-hb" edge="1" parent="1" source="pair" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=1.4;strokeColor=#111111;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;startArrow=block;startFill=1;" target="hb">
+          <mxGeometry relative="1" x="-0.0072" as="geometry">
             <Array as="points">
               <mxPoint x="574.97" y="397" />
               <mxPoint x="289" y="397" />
